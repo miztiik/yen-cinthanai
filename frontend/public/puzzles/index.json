@@ -1,6 +1,6 @@
 {
-  "builtAt": "2026-12-21T00:00:00Z",
-  "generatedSeed": "2026-12-21",
+  "builtAt": "2026-12-22T00:00:00Z",
+  "generatedSeed": "2026-12-22",
   "puzzles": [
     {
       "date": "2026-06-24",
@@ -5067,6 +5067,34 @@
       "date": "2026-12-21",
       "file": "2026-12-21-expert.json",
       "sha": "c25612b1b6893048c14fd8ab01cec407983403274fa3ec40df285c76baa098cc",
+      "shapeId": "grid",
+      "tier": "expert"
+    },
+    {
+      "date": "2026-12-22",
+      "file": "2026-12-22-easy.json",
+      "sha": "2b79ea2e4e86d61e01d55ab15b3c7c79e4572aa3e58640a8bc51bbcb736e285c",
+      "shapeId": "grid",
+      "tier": "easy"
+    },
+    {
+      "date": "2026-12-22",
+      "file": "2026-12-22-standard.json",
+      "sha": "9d61be94302391b3db1f34e11b9d6cb2895b2bcb07a9caa032ecd7507b581586",
+      "shapeId": "grid",
+      "tier": "standard"
+    },
+    {
+      "date": "2026-12-22",
+      "file": "2026-12-22-sharp.json",
+      "sha": "583595eaebd7bf7d3d1e176de6bd7326a0c16e1e31484d69545e540d30c8fbff",
+      "shapeId": "grid",
+      "tier": "sharp"
+    },
+    {
+      "date": "2026-12-22",
+      "file": "2026-12-22-expert.json",
+      "sha": "afbce4fd592fd83c6b3b636dba4e2791fd25f89a289560895d7e64958c2a7bf8",
       "shapeId": "grid",
       "tier": "expert"
     }
